@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Étude de la Complexité</title>
+    <link rel="stylesheet" href="projet.css">
+</head>
+<body>
+    <header>
+        <h1>Étude de la Complexité</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="acceuil.html">Accueil</a></li>
+            <li><a href="objectifs.html">Objectifs du Projet</a></li>
+            <li><a href="resultats.html">Résultats Obtenus</a></li>
+            <li><a href="complexite.html">Étude de la Complexité</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Analyse de la Complexité</h2>
+            <p>La complexité du projet est étudiée en fonction des paramètres suivants :</p>
+            <ul>
+                <li><strong>Nombre d’états possibles du jeu :</strong>
+                    <p>Le nombre d'états possibles du jeu est une mesure fondamentale de la complexité. Pour le jeu du saute-moutons, chaque état correspond à une configuration particulière des pions sur le plateau. Si nous considérons un plateau avec <em>M</em> moutons noirs, <em>M</em> moutons blancs et un espace vide, le nombre total d'états possibles peut être calculé en utilisant des combinaisons :</p>
+                    <p><code>Nombre total d'états = (2M + 1)! / (M! * M! * 1!)</code></p>
+                    <p>Cette formule prend en compte toutes les permutations possibles des pions et de l'espace vide. En pratique, ce nombre croît de manière exponentielle avec <em>M</em>, ce qui rend le problème de plus en plus complexe à mesure que <em>M</em> augmente.</p>
+                    <p>Pour le jeu de Nim, la complexité dépend du nombre de tas et du nombre de bâtonnets dans chaque tas. Si nous considérons <em>N</em> tas avec un nombre maximum de <em>K</em> bâtonnets dans chaque tas, le nombre total d'états possibles est donné par :</p>
+                    <p><code>Nombre total d'états = (K + 1)<sup>N</sup></code></p>
+                    <p>Cette relation montre également une croissance exponentielle avec l'augmentation du nombre de tas ou du nombre de bâtonnets.</p>
+                </li>
+                <li><strong>Nombre d’arcs dans le graphe :</strong>
+                    <p>Le nombre d'arcs dans le graphe représente le nombre de transitions possibles entre les états du jeu. Chaque arc correspond à un mouvement valide d'un pion pour le jeu du saute-moutons, ou à une action de retrait de bâtonnets pour le jeu de Nim.</p>
+                    <p>Pour le jeu du saute-moutons, chaque état peut avoir plusieurs arcs sortants, correspondant aux différentes possibilités de déplacement des pions. Le nombre total d'arcs peut être approximé par :</p>
+                    <p><code>Nombre total d'arcs ≈ Nombre total d'états * Nombre moyen de mouvements par état</code></p>
+                    <p>Le nombre moyen de mouvements par état dépend des règles du jeu et de la configuration des pions.</p>
+                    <p>Pour le jeu de Nim, chaque état peut également avoir plusieurs arcs sortants, en fonction du nombre de bâtonnets retirés dans chaque mouvement. Le nombre total d'arcs est donné par :</p>
+                    <p><code>Nombre total d'arcs ≈ Nombre total d'états * Nombre moyen de mouvements par état</code></p>
+                </li>
+                <li><strong>États d’échec en fonction du nombre de moutons et de la configuration initiale :</strong>
+                    <p>Les états d'échec sont des configurations du jeu à partir desquelles il n'est pas possible de gagner, quelles que soient les stratégies utilisées. L'analyse des états d'échec est essentielle pour comprendre la difficulté du jeu et pour élaborer des stratégies gagnantes.</p>
+                    <p>Pour le jeu du saute-moutons, les états d'échec peuvent survenir lorsque les pions sont bloqués et ne peuvent plus se déplacer vers l'espace vide. L'identification de ces états nécessite une analyse approfondie des configurations possibles et des mouvements autorisés.</p>
+                    <p>Pour le jeu de Nim, les états d'échec sont ceux où le joueur ne peut plus effectuer de mouvements valides, c'est-à-dire lorsque tous les bâtonnets ont été retirés. La stratégie gagnante connue pour le jeu de Nim permet de déterminer facilement ces états.</p>
+                </li>
+                <li><strong>Analyse de la complexité temporelle et spatiale :</strong>
+                    <p>L'analyse de la complexité temporelle et spatiale des algorithmes utilisés est également cruciale. La complexité temporelle se réfère au temps de calcul nécessaire pour résoudre le jeu, tandis que la complexité spatiale concerne la mémoire utilisée par les algorithmes.</p>
+                    <p>Pour le jeu du saute-moutons, la complexité temporelle peut être estimée en fonction du nombre d'états explorés et du nombre de mouvements considérés à chaque étape. En utilisant des techniques d'optimisation et des structures de données efficaces comme les files d'attente (deque) et les ensembles (set), nous avons pu améliorer les performances de nos algorithmes.</p>
+                    <p>La complexité spatiale est principalement déterminée par le stockage des états explorés et des graphes générés. L'utilisation de la bibliothèque Networkx nous a permis de gérer efficacement ces structures de données, même pour des configurations de jeu complexes.</p>
+                    <p>Pour le jeu de Nim, la complexité temporelle est souvent plus faible en raison de la simplicité relative du jeu et des stratégies connues. La complexité spatiale dépend du nombre de tas et de la taille maximale de chaque tas, mais reste gérable avec des algorithmes optimisés.</p>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 IDIR OUALID & BATTOU YAZID</p>
+        <img src="logo.png" alt="Université Angers" class="logo">
+    </footer>
+</body>
+</html>

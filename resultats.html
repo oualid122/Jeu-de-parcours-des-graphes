@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résultats Obtenus</title>
+    <link rel="stylesheet" href="projet.css">
+</head>
+<body>
+    <header>
+        <h1>Résultats Obtenus</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="acceuil.html">Accueil</a></li>
+            <li><a href="objectifs.html">Objectifs du Projet</a></li>
+            <li><a href="resultats.html">Résultats Obtenus</a></li>
+            <li><a href="complexite.html">Étude de la Complexité</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Présentation des Résultats</h2>
+            <p>Notre projet sur les stratégies de jeux par les graphes a abouti à plusieurs résultats significatifs pour les jeux de saute-moutons et de Nim. Voici un aperçu détaillé de nos accomplissements :</p>
+            <h3>1. Graphes Représentant les États des Jeux</h3>
+            <p>Nous avons réussi à construire des graphes détaillés représentant tous les états possibles des jeux étudiés. Pour le jeu du saute-moutons, chaque nœud du graphe représente une configuration spécifique des pions, tandis que chaque arête indique un mouvement possible entre ces configurations.</p>
+        <br>
+        <img src="capture.png" alt="capture">
+    <br>
+            <p>Ces graphes ont été générés en utilisant la bibliothèque Networkx, qui nous a permis de manipuler efficacement les structures de graphes et de visualiser les relations complexes entre les états de jeu.</p>
+       
+            <h3>2. Identification des Stratégies Gagnantes</h3>
+            <p>Nous avons identifié et documenté des stratégies gagnantes pour différents scénarios de jeu. Pour le saute-moutons, nous avons déterminé la séquence optimale de mouvements qui permet de résoudre le jeu à partir de diverses configurations initiales. Ces séquences garantissent la victoire en un minimum de mouvements.</p>
+            <p>Pour le jeu de Nim, nous avons validé et illustré les stratégies optimales basées sur les théories combinatoires. Par exemple, nous avons démontré comment la stratégie de Nim-sum (somme de Nim) peut être appliquée pour garantir une victoire lorsqu'elle est utilisée correctement.</p>
+        <br>
+        <img src="CAPTURE1.png" alt="capture1">
+    <br>
+       
+            <h3>3. Optimisation des Algorithmes</h3>
+            <p>Une partie essentielle de notre projet a été d'optimiser les algorithmes utilisés pour la construction et l'analyse des graphes. En réduisant le nombre de boucles imbriquées et en utilisant des techniques d'optimisation, nous avons amélioré les performances de nos programmes, permettant ainsi de traiter des configurations de jeu plus complexes et de manière plus efficace.</p>
+            <p>Ces optimisations ont non seulement réduit le temps de calcul, mais ont également permis une meilleure gestion de la mémoire, ce qui est crucial pour le traitement de grands graphes représentant des milliers d'états possibles.</p>
+        <br>
+        <img src="capture2.png" alt="capture2" >
+    <br>
+            <h3>4. Validation et Vérification</h3>
+            <p>Nous avons rigoureusement validé nos résultats à travers une série de tests et de simulations. Chaque stratégie identifiée a été testée sur plusieurs configurations pour assurer sa robustesse et son efficacité. Les résultats obtenus ont été comparés à des solutions connues pour vérifier leur exactitude.</p>
+
+            <h3> En Résumé : </h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre de moutons (M)</th>
+                        <th>Nombre total d'états générés</th>
+                        <th>Chemin gagnant trouvé</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>6</td>
+                        <td>['BXN', 'XBN', 'NBX', 'NXB']</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>23</td>
+                        <td>['BBXNN', 'BXBNN', 'BNBXN', 'BNBNX', 'BNXNB', 'XNBNB', 'NXBNB', 'NNBXB', 'NNXBB']</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>72</td>
+                        <td> ['BBBXNNN', 'BBXBNNN', 'BBNBXNN', 'BBNBNXN', 'BBNXNBN', 'BXNBNBN', 'XBNBNBN', 'NBXBNBN', 'NBNBXBN', 'NBNBNBX', 'NBNBNXB', 'NBNXNBB', 'NXNBNBB', 'NNXBNBB', 'NNNBXBB', 'NNNXBBB']</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>195</td>
+                        <td> ['BBBBXNNNN', 'BBBXBNNNN', 'BBBNBXNNN', 'BBBNBNXNN', 'BBBNXNBNN', 'BBXNBNBNN', 'BXBNBNBNN', 'BNBXBNBNN', 'BNBNBXBNN', 'BNBNBNBXN', 'BNBNBNBNX', 'BNBNBNXNB', 'BNBNXNBNB', 'BNXNBNBNB', 'XNBNBNBNB', 'NXBNBNBNB', 'NNBXBNBNB', 'NNBNBXBNB', 'NNBNBNBXB', 'NNBNBNXBB', 'NNBNXNBBB', 'NNXNBNBBB', 'NNNXBNBBB', 'NNNNBXBBB', 'NNNNXBBBB']</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>476</td>
+                        <td>['BBBBBXNNNNN', 'BBBBXBNNNNN', 'BBBBNBXNNNN', 'BBBBNBNXNNN', 'BBBBNXNBNNN', 'BBBXNBNBNNN', 'BBXBNBNBNNN', 'BBNBXBNBNNN', 'BBNBNBXBNNN', 'BBNBNBNBXNN', 'BBNBNBNBNXN', 'BBNBNBNXNBN', 'BBNBNXNBNBN', 'BBNXNBNBNBN', 'BXNBNBNBNBN', 'XBNBNBNBNBN', 'NBXBNBNBNBN', 'NBNBXBNBNBN', 'NBNBNBXBNBN', 'NBNBNBNBXBN', 'NBNBNBNBNBX', 'NBNBNBNBNXB', 'NBNBNBNXNBB', 'NBNBNXNBNBB', 'NBNXNBNBNBB', 'NXNBNBNBNBB', 'NNXBNBNBNBB', 'NNNBXBNBNBB', 'NNNBNBXBNBB', 'NNNBNBNBXBB', 'NNNBNBNXBBB', 'NNNBNXNBBBB', 'NNNXNBNBBBB', 'NNNNXBNBBBB', 'NNNNNBXBBBB', 'NNNNNXBBBBB']</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>En conclusion, notre projet a non seulement atteint ses objectifs initiaux, mais a également ouvert des pistes pour des recherches futures sur des jeux plus complexes et sur l'application de la théorie des graphes à d'autres domaines.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 IDIR OUALID & BATTOU YAZID</p>
+        <img src="logo.png" alt="Université Angers" class="logo">
+    </footer>
+</body>
+</html>
